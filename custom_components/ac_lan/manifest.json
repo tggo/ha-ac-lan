@@ -1,0 +1,14 @@
+{
+  "domain": "ac_lan",
+  "name": "AC LAN",
+  "codeowners": ["@tggo"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/tggo/ha-ac-lan#readme",
+  "integration_type": "device",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/tggo/ha-ac-lan/issues",
+  "loggers": ["midealocal"],
+  "requirements": ["midea-local==6.6.0"],
+  "version": "v0.6.11"
+}
